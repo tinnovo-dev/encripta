@@ -3,6 +3,8 @@
 Script en Bash para Linux que detecta las memorias USB conectadas y,
 solo con permiso expreso del usuario, puede formatearlas cifradas.
 
+**Creado por Tinnovo.**
+
 ## Qué hace
 
 - Detecta las memorias y discos USB conectados.
